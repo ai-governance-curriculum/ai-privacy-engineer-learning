@@ -1,5 +1,8 @@
 # Labs for mod-102-privacy-threat-modelling (Privacy Threat Modelling for AI Systems)
 
-Planned labs:
+Guided, step-by-step hands-on practice for mod-102. These are distinct from the module's `exercises/` (which produce the written threat-model bundle — DFD, register, PRAM overlay, persona routing, PbD checkpoints). The labs give you muscle memory in code for the pre-flight checks you run *on* that bundle before a LINDDUN GO workshop or a DPIA handoff.
 
-- `lab-01` — lab-01
+## Labs
+
+- [`lab-01-privacy-dfd-linter.md`](lab-01-privacy-dfd-linter.md) — ~90 min. Build a Python CLI that lints a privacy-DFD JSON manifest against chapter 02: the nine-sink template (training corpora / retrieval corpora / inference prompts / generated outputs / prompt-completion logs / model weights / embeddings / caches / telemetry), the privacy-specific edge labels (data classes / lawful basis / trust boundary crossed / transport control / destination retention / cross-border mechanism), the canonical external entities, and the trust-boundary type set (plus the tenant-boundary rule for multi-tenant systems). Covers chapters 01, 02. Ships a pytest suite you extend. This is the pre-flight check before a LINDDUN GO workshop (chapter 04 / exercise 02).
+- [`lab-02-linddun-pram-register.md`](lab-02-linddun-pram-register.md) — ~90 min. Build a Python CLI that validates a LINDDUN threat register overlaid with PRAM scores and persona routing: the chapter-03/05 completeness matrix (every element × 7 categories has a threat or an explicit N/A reason), the chapter-06 row schema (categories / scores / anchors / inherent vs. residual), the chapter-07 routing anti-patterns ("everything to DP" catches non-I/D1 training-time routings; "everything to redaction" catches control statements with no named sink), and the persona + accepter rules (every in-scope row has a primary persona; residual-equal-inherent requires a named accepter). Computes a top-N triage from inherent L × I. Covers chapters 03, 04, 05, 06, 07. Ships a pytest suite you extend. This is the pre-flight check before a DPIA handoff (mod-111).
