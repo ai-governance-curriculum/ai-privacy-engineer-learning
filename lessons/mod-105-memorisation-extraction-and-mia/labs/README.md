@@ -1,5 +1,6 @@
 # Labs for mod-105-memorisation-extraction-and-mia (Memorisation, Extraction, and Membership-Inference Risk Engineering)
 
-Planned labs:
+Guided, step-by-step hands-on sessions that build the measurement-side artifacts the module's chapters assume on the output side. They are complementary to the `exercises/` prompts — the exercises build the attacks themselves (shadow-model MIA, LiRA, extraction, canary planting); the labs build the reporting, gating, and defender-triage artifacts those attacks feed into.
 
-- `lab-01` — lab-01
+- [Lab 01 — TPR@FPR Reporting Harness, Bootstrap CI, and Log-Log ROC Gate](lab-01-tpr-at-fpr-report-and-ci-gate.md) — chapters 03 + 08. Consumes per-example `(score, label)` CSVs from any MIA attack; emits the chapter-08 audit-directory shape (summary.json, provenance.json, log-log ROC plot) with a chapter-03 TPR@FPR triple + diagnostic bootstrap CI, and enforces a release gate.
+- [Lab 02 — Defender Triage Table Scorer and Release Gate](lab-02-defender-triage-scorer.md) — chapter 07. Consumes baseline + per-mitigation measurement JSONs; emits the chapter-07-shaped Markdown triage table + machine-readable JSON, enforces the chapter's "no TBDs / rejected rows have a dominant-cost rationale" invariants, and fails the build when no chosen mitigation lands under the gate.
