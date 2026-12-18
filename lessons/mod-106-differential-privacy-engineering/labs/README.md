@@ -1,5 +1,6 @@
 # Labs for mod-106-differential-privacy-engineering (Differential Privacy Engineering for ML and LLM Training)
 
-Planned labs:
+Each lab is a guided hands-on session (~60–90 minutes) that produces a runnable artefact plus a committed pytest suite. Labs are *guided practice* — step-by-step, with code to paste and expected output to check against. They are deliberately scoped not to duplicate the module's `exercises/` (which are more open-ended drills).
 
-- `lab-01` — lab-01
+- [Lab 01 — DP-SGD Audit-Log Producer, Cross-Accountant Check, and Sanity-Check CI Gate](lab-01-audit-log-producer-and-sanity-check-gate.md) — chapters 02 + 09. Build the chapter-09-shaped `audit-log.json` from a mechanism specification `(q, σ, T, δ)`. Compute ε under Opacus `PRVAccountant`, cross-check against Microsoft `prv_accountant`, run the five chapter-02 sanity checks (monotonicity in T / σ / q, cross-library agreement, degenerate cases), exit non-zero on any failure. Complements exercise 01 (cross-σ / cross-T sweep + comparison report) by producing the CI-shaped audit artefact one chosen spec persists for a release.
+- [Lab 02 — Confident-GNMax PATE Aggregator Simulator and Data-Independent ε Trace](lab-02-confident-gnmax-pate-aggregator-simulator.md) — chapter 06. Build the aggregator (threshold check → noisy argmax → abstain) against synthetic teacher vote distributions, compose the per-query Gaussian mechanisms into a data-independent RDP trace, track abstention rate and labelled subset size, and emit the chapter-09-shaped PATE release schema. Complements exercise 05 (full PATE pipeline including teachers, student, data-dependent Papernot-Song 2018 accountant) by isolating the aggregator and its data-independent cost.
