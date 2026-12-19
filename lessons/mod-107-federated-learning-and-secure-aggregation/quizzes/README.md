@@ -1,3 +1,5 @@
-# Federated Learning, Secure Aggregation, and On-Device Privacy Engineering quizzes
+# Quizzes for mod-107-federated-learning-and-secure-aggregation (Federated Learning, Secure Aggregation, and On-Device Privacy Engineering)
 
-Authored under the autonomous fill-in loop.
+Each quiz is a knowledge check across the module's chapters. Pick the option that reflects what the chapters actually teach — not the option that merely sounds correct in general FL practice. Each question has an answer key with a one- to two-sentence explanation pointing to the source chapter.
+
+- [Quiz 01 — Federated Learning, Secure Aggregation, and On-Device Privacy Engineering](quiz-01-federated-learning-and-secure-aggregation.md) — twelve MCQs covering chapters 01–08: the cross-device vs. cross-silo shape decision, FedAvg / FedProx and client-selection as a privacy decision, the TFF / FLARE / PySyft library map, Bonawitz-SA threshold tuning and the threat-model one-liner, DP-FL granularity and the sampling-rate composition lever, DLG viability and the SA ↔ Byzantine-robust aggregation tension, the GDPR controller / processor / joint-controller boundary, the `ai-infra-mlops` ownership split, and the SA + DP + participation-cap cross-chapter bind.
