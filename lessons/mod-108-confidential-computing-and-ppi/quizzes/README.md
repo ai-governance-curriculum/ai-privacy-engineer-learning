@@ -1,3 +1,5 @@
-# Confidential Computing and Privacy-Preserving Inference (TEE, HE, MPC) quizzes
+# Quizzes for mod-108-confidential-computing-and-ppi (Confidential Computing and Privacy-Preserving Inference (TEE, HE, MPC))
 
-Authored under the autonomous fill-in loop.
+Each quiz is a knowledge check across the module's chapters. Pick the option that reflects what the chapters actually teach — not the option that merely sounds correct in general confidential-computing practice. Each question has an answer key with a one- to two-sentence explanation pointing to the source chapter.
+
+- [Quiz 01 — Confidential Computing and Privacy-Preserving Inference (TEE, HE, MPC)](quiz-01-confidential-computing-and-ppi.md) — twelve MCQs covering chapters 01–07: the TEE threat-model exclusions (side channels, vendor-root compromise), the Intel SGX / AMD SEV-SNP / Intel TDX / NVIDIA H100 CC positioning, the SEV-SNP attestation report fields and the three chapter-02 KMS-policy failure modes, the measurement allow-list lifecycle, the Azure Trusted-Launch vs. Confidential-VM gotcha and the chapter-03 hyperscaler decision matrix, Apple PCC's stateless-computation and non-targetability gaps, CKKS vs. BFV scheme choice and the HE performance ceiling for LLMs, MPC arithmetic/boolean protocols and round complexity, and the chapter-07 memo-structure cross-bind (why TEE for a single-tenant LLM deployment where AMD root-CA trust is acceptable).
